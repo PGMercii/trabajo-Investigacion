@@ -1,7 +1,7 @@
 const productos = [
-  { id: 1, nombre: "El Quijote", precio: 10.99, stock: 5 },
-  { id: 2, nombre: "Cien Años de Soledad", precio: 12.99, stock: 4 },
-  { id: 3, nombre: "La Odisea", precio: 9.50, stock: 3 },
+  { id: 1, nombre: "El diario de ana frank", precio: 10.99, stock: 5 },
+  { id: 2, nombre: "Rompiendo el circulo", precio: 12.99, stock: 4 },
+  { id: 3, nombre: "lazarillo de tormes", precio: 9.50, stock: 3 },
   { id: 4, nombre: "1984", precio: 11.75, stock: 6 },
 ];
 
@@ -159,3 +159,4 @@ document.getElementById("seguir-comprando").addEventListener("click", () => {
 });
 
 mostrarProductos();
+
